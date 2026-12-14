@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Códigos QR Dinámicos — PalkioTech</title>
+  <meta name="description" content="Códigos QR dinámicos para menús, promociones, eventos y formularios. Imprime una vez y cambia el destino cuando quieras. Planes desde $4.900/mes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/logo-mark.png">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+  <div class="promo-bar">
+    📱 <strong>Promo Anual QR Dinámicos:</strong> Paga 10 meses y disfruta 12 (2 meses gratis en todos los planes).
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link" aria-label="Inicio PalkioTech">
+        <span class="brand-logo"><img src="assets/logo-mark.png" alt="" width="44" height="44"><span class="wordmark"><b>Palkio</b><span>Tech</span></span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="paginas-web.html">Páginas Web</a>
+        <a href="palkiotag.html">Google y PalkioTag</a>
+        <a href="qr-dinamicos.html" class="active">QR Dinámicos</a>
+        <a href="fidelidad.html">Fidelidad</a>
+        <a href="index.html#combos">Combos</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-wa btn-sm" href="https://wa.me/573132939656?text=%C2%A1Hola%20PalkioTech!%20Quiero%20informaci%C3%B3n%20sobre%20los%20C%C3%B3digos%20QR%20Din%C3%A1micos." target="_blank" rel="noopener">
+          WhatsApp: +57 313 293 9656
+        </a>
+        <button class="menu-toggle" data-menu-toggle aria-label="Abrir menú" aria-expanded="false">☰</button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" data-mobile-menu>
+      <a href="index.html">Inicio (Portafolio General)</a>
+      <a href="paginas-web.html">🌐 Páginas Web</a>
+      <a href="palkiotag.html">📍 Google y PalkioTag</a>
+      <a href="qr-dinamicos.html" class="active">📱 Códigos QR Dinámicos</a>
+      <a href="fidelidad.html">💳 Tarjetas de Fidelidad</a>
+      <a href="index.html#combos">🎁 Combos de Fin de Año</a>
+      <a class="btn btn-wa" href="https://wa.me/573132939656?text=%C2%A1Hola%20PalkioTech!%20Quiero%20informaci%C3%B3n%20sobre%20los%20C%C3%B3digos%20QR%20Din%C3%A1micos." target="_blank" rel="noopener">
+        Hablar por WhatsApp (+57 313 293 9656)
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-centered">
+        <div class="breadcrumb">
+          <a href="index.html">← Volver al Portafolio General</a> / <span>Códigos QR Dinámicos</span>
+        </div>
+        <div><span class="pill pill-green">📱 Menús • Promociones • Eventos • Formularios</span></div>
+        <h1>Imprime tu código QR <span>una sola vez</span> y cámbialo las veces que quieras.</h1>
+        <p class="hero-lead">
+          Deja de gastar plata volviendo a imprimir cartas, volantes o adhesivos cada vez que cambian tus precios o promociones. Con nuestros <strong>QR Dinámicos</strong> editas a dónde lleva tu código desde el celular y ves cuántas personas lo escanean.
+        </p>
+        <div class="hero-cta">
+          <a href="#planes-qr" class="btn btn-primary">Ver planes desde $4.900/mes</a>
+          <a href="https://qr.palkiotech.com/" target="_blank" rel="noopener" class="btn btn-outline">Ir a qr.palkiotech.com ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Plans with Monthly / Annual Toggle -->
+    <section id="planes-qr" class="section section-alt">
+      <div class="container">
+        <div class="section-head center">
+          <span class="pill pill-blue">Elige tu frecuencia de pago</span>
+          <h2>Planes claros para cada tamaño de negocio</h2>
+        </div>
+
+        <div class="toggle-wrap">
+          <div class="toggle-group" role="tablist" data-toggle-group="qr-plans">
+            <button type="button" class="toggle-btn active" role="tab" aria-selected="true"
+              data-tab-target="mensual"
+              data-helper-text="<strong>Pago Mensual:</strong> Sin cláusulas de permanencia. Empiezas desde $4.900 al mes y subes de plan cuando tu negocio crezca.">
+              Pago Mensual
+            </button>
+            <button type="button" class="toggle-btn" role="tab" aria-selected="false"
+              data-tab-target="anual"
+              data-helper-text="<strong>Promo Anual (2 meses gratis):</strong> Pagas solo 10 meses y disfrutas los 12 meses completos. ¡Ahorras hasta $99.800 al año!">
+              🎉 Pago Anual (2 meses gratis)
+            </button>
+          </div>
+          <div class="toggle-helper" data-toggle-helper="qr-plans">
+            <strong>Pago Mensual:</strong> Sin cláusulas de permanencia. Empiezas desde $4.900 al mes y subes de plan cuando tu negocio crezca.
+          </div>
+        </div>
+
+        <!-- TAB 1: MENSUAL -->
+        <div class="tab-panel active" data-tab-scope="qr-plans" data-tab-panel="mensual">
+          <div class="grid-4">
+            <!-- Individual -->
+            <article class="card">
+              <h3>Individual Básico</h3>
+              <p class="card-desc">Para 1 menú digital o 1 enlace en tu local.</p>
+              <div class="price-block">
+                <div class="price-row">
+                  <span class="price-now">$4.900</span>
+                  <span class="price-period">/ mes</span>
+                </div>
+                <div class="price-note">O $49.000/año (2 meses gratis)</div>
+              </div>
+              <ul class="feature-list">
+                <li><strong>1 QR dinámico</strong> para cualquier uso.</li>
+                <li>Hasta <strong>500 escaneos</strong> al mes.</li>
+                <li>Historial de analítica: <strong>7 días</strong>.</li>
+              </ul>
+              <div class="card-footer">
+                <a class="btn btn-wa btn-block" href="https://wa.me/573132939656?text=%C2%A1Hola%20PalkioTech!%20Quiero%20activar%20el%20Plan%20QR%20Individual%20B%C3%A1sico%20Mensual%20(%244.900%2Fmes)." target="_blank" rel="noopener">Activar Individual</a>
+              </div>
+            </article>
+
+            <!-- Básico -->
+            <article class="card">
+              <h3>Básico</h3>
+              <p class="card-desc">Ideal si tienes 2 usos (ej. Menú + Encuesta/Promos).</p>
+              <div class="price-block">
+                <div class="price-row">
+                  <span class="price-now">$8.900</span>
+                  <span class="price-period">/ mes</span>
+                </div>
+                <div class="price-note">O $89.000/año (2 meses gratis)</div>
+              </div>
+              <ul class="feature-list">
+                <li><strong>2 QR dinámicos</strong> editables.</li>
+                <li>Hasta <strong>1.000 escaneos</strong> al mes en total.</li>
+                <li>Historial de analítica: <strong>7 días</strong>.</li>
+              </ul>
+              <div class="card-footer">
+                <a class="btn btn-wa btn-block" href="https://wa.me/573132939656?text=%C2%A1Hola%20PalkioTech!%20Quiero%20activar%20el%20Plan%20QR%20B%C3%A1sico%20Mensual%20(%248.900%2Fmes)." target="_blank" rel="noopener">Activar Básico</a>
+              </div>
+            </article>
+
+            <!-- Emprendedor -->
+            <article class="card card-featured">
+              <span class="pill pill-dark" style="align-self:flex-start; margin-bottom:10px;">⭐ Más elegido</span>
+              <h3>Emprendedor</h3>
+              <p class="card-desc">Tu logo dentro del QR y sin marca de agua.</p>
+              <div class="price-block">
+                <div class="price-row">
+                  <span class="price-now">$19.900</span>
+                  <span class="price-period">/ mes</span>
+                </div>
+                <div class="price-note">O $199.000/año (2 meses gratis)</div>
+              </div>
+              <ul class="feature-list">
+                <li><strong>10 QR dinámicos</strong> + 5 carpetas.</li>
+                <li>Hasta <strong>10.000 escaneos</strong> al mes.</li>
+                <li>Historial de analítica: <strong>90 días</strong>.</li>
+                <li><strong>Tu logo dentro del QR</strong> + Sin marca QRio.</li>
+                <li>Descarga en alta calidad (PNG y SVG).</li>
+              </ul>
+              <div class="card-footer">
+                <a class="btn btn-wa btn-block" href="https://wa.me/573132939656?text=%C2%A1Hola%20PalkioTech!%20Quiero%20activar%20el%20Plan%20QR%20Emprendedor%20Mensual%20(%2419.900%2Fmes)." target="_blank" rel="noopener">Activar Emprendedor</a>
+              </div>
+            </article>
+
+            <!-- Pro -->
+            <article class="card">
+              <h3>Pro</h3>
+              <p class="card-desc">Para restaurantes grandes, eventos, agencias o varias sedes.</p>
+              <div class="price-block">
+                <div class="price-row">
+                  <span class="price-now">$49.900</span>
+                  <span class="price-period">/ mes</span>
+                </div>
+                <div class="price-note">O $499.000/año (2 meses gratis)</div>
+              </div>
+              <ul class="feature-list">
+                <li><strong>50 QR dinámicos</strong> + Carpetas ilimitadas.</li>
+                <li>Hasta <strong>100.000 escaneos</strong> al mes.</li>
+                <li>Historial de analítica: <strong>1 año</strong>.</li>
+                <li>Tu logo + PNG/SVG + Sin marca QRio.</li>
+                <li>Programar cambios de destino + CSV masivo.</li>
+                <li>Hasta <strong>3 personas</strong> en tu equipo.</li>
+              </ul>
+              <div class="card-footer">
+                <a class="btn btn-wa btn-block" href="https://wa.me/573132939656?text=%C2%A1Hola%20PalkioTech!%20Quiero%20activar%20el%20Plan%20QR%20Pro%20Mensual%20(%2449.900%2Fmes)." target="_blank" rel="noopener">Activar Pro</a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- TAB 2: ANUAL (2 MESES GRATIS) -->
+        <div class="tab-panel" data-tab-scope="qr-plans" data-tab-panel="anual">
+          <div class="grid-4">
+            <article class="card">
+              <span class="pill pill-green" style="align-self:flex-start; margin-bottom:10px;">Ahorras $9.800</span>
+              <h3>Individual Anual</h3>
+              <p class="card-desc">Paga 10 meses y disfruta todo el año.</p>
+              <div class="price-block">
+                <div><span class="price-old">Antes $58.800</span></div>
+                <div class="price-row">
+                  <span class="price-now">$49.000</span>
+                  <span class="price-period">/ año</span>
+                </div>
+                <div class="price-note">2 meses gratis incluidos</div>
+              </div>
+              <ul class="feature-list">
+                <li><strong>1 QR dinámico</strong> para cualquier uso.</li>
+                <li>Hasta <strong>500 escaneos</strong> al mes.</li>
+                <li>Historial de analítica: <strong>7 días</strong>.</li>
+              </ul>
+              <div class="card-footer">
+                <a class="btn btn-wa btn-block" href="https://wa.me/573132939656?text=%C2%A1Hola%20PalkioTech!%20Quiero%20activar%20el%20Plan%20QR%20Individual%20Anual%20(%2449.000%2Fa%C3%B1o)." target="_blank" rel="noopener">Activar Anual</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <span class="pill pill-green" style="align-self:flex-start; margin-bottom:10px;">Ahorras $17.800</span>
+              <h3>Básico Anual</h3>
+              <p class="card-desc">Paga 10 meses y disfruta todo el año.</p>
+              <div class="price-block">
+                <div><span class="price-old">Antes $106.800</span></div>
+                <div class="price-row">
+                  <span class="price-now">$89.000</span>
+                  <span class="price-period">/ año</span>
+                </div>
+                <div class="price-note">2 meses gratis incluidos</div>
+              </div>
+              <ul class="feature-list">
+                <li><strong>2 QR dinámicos</strong> editables.</li>
+                <li>Hasta <strong>1.000 escaneos</strong> al mes en total.</li>
+                <li>Historial de analítica: <strong>7 días</strong>.</li>
+              </ul>
+              <div class="card-footer">
+                <a class="btn btn-wa btn-block" href="https://wa.me/573132939656?text=%C2%A1Hola%20PalkioTech!%20Quiero%20activar%20el%20Plan%20QR%20B%C3%A1sico%20Anual%20(%2489.000%2Fa%C3%B1o)." target="_blank" rel="noopener">Activar Anual</a>
+              </div>
+            </article>
+
+            <article class="card card-featured">
+              <span class="pill pill-green" style="align-self:flex-start; margin-bottom:10px;">⭐ Ahorras $39.800</span>
+              <h3>Emprendedor Anual</h3>
+              <p class="card-desc">Tu logo en tus QRs durante 12 meses completos.</p>
+              <div class="price-block">
+                <div><span class="price-old">Antes $238.800</span></div>
+                <div class="price-row">
+                  <span class="price-now">$199.000</span>
+                  <span class="price-period">/ año</span>
+                </div>
+                <div class="price-note">2 meses gratis incluidos</div>
+              </div>
+              <ul class="feature-list">
+                <li><strong>10 QR dinámicos</strong> + 5 carpetas.</li>
+                <li>Hasta <strong>10.000 escaneos</strong> al mes.</li>
+                <li>Analítica <strong>90 días</strong> + Tu logo + PNG/SVG + Sin marca QRio.</li>
+              </ul>
+              <div class="card-footer">
+                <a class="btn btn-wa btn-block" href="https://wa.me/573132939656?text=%C2%A1Hola%20PalkioTech!%20Quiero%20activar%20el%20Plan%20QR%20Emprendedor%20Anual%20(%24199.000%2Fa%C3%B1o)." target="_blank" rel="noopener">Activar Anual</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <span class="pill pill-green" style="align-self:flex-start; margin-bottom:10px;">Ahorras $99.800</span>
+              <h3>Pro Anual</h3>
+              <p class="card-desc">Máxima capacidad para equipos y sedes.</p>
+              <div class="price-block">
+                <div><span class="price-old">Antes $598.800</span></div>
+                <div class="price-row">
+                  <span class="price-now">$499.000</span>
+                  <span class="price-period">/ año</span>
+                </div>
+                <div class="price-note">2 meses gratis incluidos</div>
+              </div>
+              <ul class="feature-list">
+                <li><strong>50 QR dinámicos</strong> + <strong>100.000 escaneos/mes</strong>.</li>
+                <li>Analítica <strong>1 año</strong> + Carpetas ilimitadas.</li>
+                <li>Logo, PNG/SVG, programación, CSV masivo y 3 usuarios.</li>
+              </ul>
+              <div class="card-footer">
+                <a class="btn btn-wa btn-block" href="https://wa.me/573132939656?text=%C2%A1Hola%20PalkioTech!%20Quiero%20activar%20el%20Plan%20QR%20Pro%20Anual%20(%24499.000%2Fa%C3%B1o)." target="_blank" rel="noopener">Activar Anual</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="brand-logo on-dark"><img src="assets/logo-mark.png" alt="" width="48" height="48"><span class="wordmark"><b>Palkio</b><span>Tech</span></span></span>
+          <p>Tecnología fácil para que tu negocio venda más, sin enredos. Bogotá, Colombia.</p>
+        </div>
+        <div>
+          <h4>Otras Soluciones</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Portafolio General</a></li>
+            <li><a href="paginas-web.html">Páginas Web (Landing)</a></li>
+            <li><a href="palkiotag.html">Google y PalkioTag</a></li>
+            <li><a href="fidelidad.html">Tarjetas de Fidelidad</a></li>
+            <li><a href="index.html#combos">Combos de Fin de Año</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contacto Directo</h4>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/573132939656" target="_blank" rel="noopener">WhatsApp: +57 313 293 9656</a></li>
+            <li><a href="mailto:palkiotech@gmail.com">palkiotech@gmail.com</a></li>
+            <li><a href="https://qr.palkiotech.com/" target="_blank" rel="noopener">qr.palkiotech.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 PalkioTech. Todos los derechos reservados.</span>
+        <span>Precios en Pesos Colombianos (COP).</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/573132939656?text=%C2%A1Hola%20PalkioTech!%20Quiero%20asesor%C3%ADa%20sobre%20los%20QR%20Din%C3%A1micos." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 .5C7.44.5.5 7.44.5 16c0 2.74.72 5.41 2.08 7.77L.38 31.62l8.04-2.11A15.44 15.44 0 0016 31.5c8.56 0 15.5-6.94 15.5-15.5S24.56.5 16 .5zm0 28.35a12.8 12.8 0 01-6.53-1.79l-.47-.28-4.77 1.25 1.27-4.65-.31-.48A12.82 12.82 0 013.15 16C3.15 8.91 8.91 3.15 16 3.15S28.85 8.91 28.85 16 23.09 28.85 16 28.85zm7.03-9.6c-.39-.19-2.28-1.12-2.63-1.25-.35-.13-.61-.19-.87.19-.26.39-1 1.25-1.22 1.51-.22.26-.45.29-.84.1-.39-.19-1.63-.6-3.1-1.92-1.15-1.02-1.92-2.29-2.15-2.67-.22-.39-.02-.6.17-.79.17-.17.39-.45.58-.68.19-.22.26-.39.39-.64.13-.26.06-.48-.03-.68-.1-.19-.87-2.09-1.19-2.86-.31-.75-.63-.65-.87-.66h-.74c-.26 0-.68.1-1.03.48-.35.39-1.35 1.32-1.35 3.22s1.38 3.74 1.58 3.99c.19.26 2.72 4.16 6.6 5.83.92.4 1.64.64 2.2.82.92.29 1.76.25 2.43.15.74-.11 2.28-.93 2.6-1.83.32-.9.32-1.67.22-1.83-.09-.16-.35-.26-.74-.45z"/></svg>
+    <span>Escríbenos</span>
+  </a>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
+
+

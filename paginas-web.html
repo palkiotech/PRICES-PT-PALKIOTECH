@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Páginas Web (Landing Pages) — PalkioTech</title>
+  <meta name="description" content="Planes de páginas web tipo Landing para tu negocio: Pago Único o Plan Anual todo incluido con hasta 40% OFF por Temporada de Fin de Año.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/logo-mark.png">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+  <div class="promo-bar">
+    🎄 <strong>Especial Fin de Año en Páginas Web:</strong> 30% a 40% OFF + Bono Punto Google a solo $15.000 — Válido hasta el 31 de diciembre o primeros 10 cupos.
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link" aria-label="Inicio PalkioTech">
+        <span class="brand-logo"><img src="assets/logo-mark.png" alt="" width="44" height="44"><span class="wordmark"><b>Palkio</b><span>Tech</span></span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="paginas-web.html" class="active">Páginas Web</a>
+        <a href="palkiotag.html">Google y PalkioTag</a>
+        <a href="qr-dinamicos.html">QR Dinámicos</a>
+        <a href="fidelidad.html">Fidelidad</a>
+        <a href="index.html#combos">Combos</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-wa btn-sm" href="https://wa.me/573132939656?text=%C2%A1Hola%20PalkioTech!%20Quiero%20cotizar%20una%20P%C3%A1gina%20Web%20con%20la%20promo%20de%20Fin%20de%20A%C3%B1o." target="_blank" rel="noopener">
+          WhatsApp: +57 313 293 9656
+        </a>
+        <button class="menu-toggle" data-menu-toggle aria-label="Abrir menú" aria-expanded="false">☰</button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" data-mobile-menu>
+      <a href="index.html">Inicio (Portafolio General)</a>
+      <a href="paginas-web.html" class="active">🌐 Páginas Web</a>
+      <a href="palkiotag.html">📍 Google y PalkioTag</a>
+      <a href="qr-dinamicos.html">📱 Códigos QR Dinámicos</a>
+      <a href="fidelidad.html">💳 Tarjetas de Fidelidad</a>
+      <a href="index.html#combos">🎁 Combos de Fin de Año</a>
+      <a class="btn btn-wa" href="https://wa.me/573132939656?text=%C2%A1Hola%20PalkioTech!%20Quiero%20cotizar%20una%20P%C3%A1gina%20Web%20con%20la%20promo%20de%20Fin%20de%20A%C3%B1o." target="_blank" rel="noopener">
+        Hablar por WhatsApp (+57 313 293 9656)
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-centered">
+        <div class="breadcrumb">
+          <a href="index.html">← Volver al Portafolio General</a> / <span>Páginas Web</span>
+        </div>
+        <div><span class="pill pill-promo">🔥 Hasta 40% OFF • Temporada Fin de Año</span></div>
+        <h1>Tu vitrina profesional abierta <span>24/7</span> en el celular de tus clientes.</h1>
+        <p class="hero-lead">
+          Una página web tipo <strong>Landing</strong> muestra tus servicios de forma ordenada, da confianza inmediata, te ayuda a aparecer en Google y lleva a la gente directo a tu WhatsApp lista para comprar.
+        </p>
+        <div class="hero-cta">
+          <a href="#planes-web" class="btn btn-primary">Ver planes y precios</a>
+          <a href="https://www.palkiotech.com/" target="_blank" rel="noopener" class="btn btn-outline">Conocer palkiotech.com ↗</a>
+        </div>
+        <div class="hero-trust">
+          <span>✓ Entrega en 5 a 8 días hábiles</span>
+          <span>✓ 50% al iniciar y 50% contra entrega</span>
+          <span>✓ Candadito de seguridad SSL incluido</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Plans with Interactive Toggle -->
+    <section id="planes-web" class="section section-alt">
+      <div class="container">
+        <div class="section-head center">
+          <span class="pill pill-blue">Elige tu modalidad</span>
+          <h2>¿Prefieres Pago Único o Plan Anual Todo Incluido?</h2>
+          <p>Cambia de pestaña para comparar fácilmente cuál se ajusta mejor a tu bolsillo hoy.</p>
+        </div>
+
+        <div class="toggle-wrap">
+          <div class="toggle-group" role="tablist" data-toggle-group="web-plans">
+            <button type="button" class="toggle-btn active" role="tab" aria-selected="true"
+              data-tab-target="anual"
+              data-helper-text="<strong>Plan Anual Todo Incluido:</strong> Arrancas hoy con menor inversión y te olvidas del mantenimiento, porque incluye dominio, hosting y cambios de secciones durante el año.">
+              📅 Planes Anuales (Hasta 40% OFF)
+            </button>
+            <button type="button" class="toggle-btn" role="tab" aria-selected="false"
+              data-tab-target="unico"
+              data-helper-text="<strong>Pago Único:</strong> Pagas una sola vez por el diseño, la página es tuya y al año siguiente solo renuevas tu nombre en internet (dominio).">
+              💎 Pago Único (30% OFF)
+            </button>
+          </div>
+          <div class="toggle-helper" data-toggle-helper="web-plans">
+            <strong>Plan Anual Todo Incluido:</strong> Arrancas hoy con menor inversión y te olvidas del mantenimiento, porque incluye dominio, hosting y cambios de secciones durante el año.
+          </div>
+        </div>
+
+        <!-- TAB 1: PLANES ANUALES -->
+        <div class="tab-panel active" data-tab-scope="web-plans" data-tab-panel="anual">
+          <div class="grid-3">
+            <!-- Básico Anual pkcol -->
+            <article class="card">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px;">
+                <span class="pill pill-promo">40% OFF</span>
+                <span class="pill pill-blue">Más económico</span>
+              </div>
+              <h3>Básico Anual (pkcol.com)</h3>
+              <p class="card-desc">Ideal para empezar rápido sin comprar dominio aparte.</p>
+              <div class="price-block">
+                <div><span class="price-old">Antes $350.000</span></div>
+                <div class="price-row">
+                  <span class="price-now">$210.000</span>
+                  <span class="price-period">/ 1er año</span>
+                </div>
+                <div class="price-note">Ahorras $140.000 • Dirección tipo tunegocio.pkcol.com</div>
+              </div>
+              <ul class="feature-list">
+                <li><strong>5 secciones:</strong> Inicio, Servicios, Nosotros, Galería y Contacto.</li>
+                <li>Subdominio <code>.pkcol.com</code> + Hosting gratis.</li>
+                <li>Adaptable a celular, tablet y PC + SEO básico Google.</li>
+                <li>Certificado de seguridad SSL y número de contacto.</li>
+                <li><strong>2 cambios de sección al año gratis.</strong></li>
+              </ul>
+              <div class="card-footer">
+                <a class="btn btn-wa btn-block" href="https://wa.me/573132939656?text=%C2%A1Hola%20PalkioTech!%20Quiero%20aprovechar%20la%20promo%20de%20Fin%20de%20A%C3%B1o%20en%20el%20Plan%20B%C3%A1sico%20Anual%20pkcol.com%20(%24210.000)." target="_blank" rel="noopener">
+                  Lo quiero por WhatsApp
+                </a>
+              </div>
+            </article>
+
+            <!-- Básico Anual .com -->
+            <article class="card">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px;">
+                <span class="pill pill-promo">35% OFF</span>
+                <span class="pill pill-blue">Con tu .com</span>
+              </div>
+              <h3>Básico Anual (Dominio .com)</h3>
+              <p class="card-desc">Tu propia marca en internet con cambios incluidos todo el año.</p>
+              <div class="price-block">
+                <div><span class="price-old">Antes $400.000</span></div>
+                <div class="price-row">
+                  <span class="price-now">$260.000</span>
+                  <span class="price-period">/ 1er año</span>
+                </div>
+                <div class="price-note">Ahorras $140.000 • Tu propio dominio .com incluido</div>
+              </div>
+              <ul class="feature-list">
+                <li><strong>5 secciones:</strong> Inicio, Servicios, Nosotros, Galería y Contacto.</li>
+                <li><strong>Dominio .com propio incluido</strong> + Hosting gratis.</li>
+                <li>Adaptable a celular, tablet y PC + SEO básico Google.</li>
+                <li>Certificado de seguridad SSL y número de contacto.</li>
+                <li><strong>2 cambios de sección al año gratis.</strong></li>
+              </ul>
+              <div class="card-footer">
+                <a class="btn btn-wa btn-block" href="https://wa.me/573132939656?text=%C2%A1Hola%20PalkioTech!%20Quiero%20aprovechar%20la%20promo%20de%20Fin%20de%20A%C3%B1o%20en%20el%20Plan%20B%C3%A1sico%20Anual%20con%20dominio%20.com%20(%24260.000)." target="_blank" rel="noopener">
+                  Lo quiero por WhatsApp
+                </a>
+              </div>
+            </article>
+
+            <!-- Premium Anual -->
+            <article class="card card-featured">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px;">
+                <span class="pill pill-promo">40% OFF</span>
+                <span class="pill pill-dark">⭐ Recomendado</span>
+              </div>
+              <h3>Premium Anual (.com)</h3>
+              <p class="card-desc">La experiencia completa para negocios que quieren verse de primer nivel.</p>
+              <div class="price-block">
+                <div><span class="price-old">Antes $600.000</span></div>
+                <div class="price-row">
+                  <span class="price-now">$360.000</span>
+                  <span class="price-period">/ 1er año</span>
+                </div>
+                <div class="price-note">Ahorras $240.000 • Todo incluido + 5 cambios al año</div>
+              </div>
+              <ul class="feature-list">
+                <li><strong>8 secciones a tu preferencia</strong> + Carrusel visual.</li>
+                <li><strong>Dominio .com incluido</strong> + Hosting gratis + SSL.</li>
+                <li>Diseño profesional integrado con WhatsApp y Redes Sociales.</li>
+                <li>Panel de administración, Formulario de contacto y Google Maps.</li>
+                <li>Galería multimedia + <strong>5 cambios de sección al año gratis.</strong></li>
+              </ul>
+              <div class="card-footer">
+                <a class="btn btn-wa btn-block" href="https://wa.me/573132939656?text=%C2%A1Hola%20PalkioTech!%20Quiero%20aprovechar%20la%20promo%20de%20Fin%20de%20A%C3%B1o%20en%20el%20Plan%20Premium%20Anual%20(%24360.000)." target="_blank" rel="noopener">
+                  Quiero el Plan Premium Anual
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- TAB 2: PAGO ÚNICO -->
+        <div class="tab-panel" data-tab-scope="web-plans" data-tab-panel="unico">
+          <div class="grid-2" style="max-width:900px; margin:0 auto;">
+            <!-- Landing Básica Pago Único -->
+            <article class="card">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px;">
+                <span class="pill pill-promo">30% OFF</span>
+                <span class="pill pill-blue">Pago Único</span>
+              </div>
+              <h3>Landing Básica</h3>
+              <p class="card-desc">Página informativa clara, rápida y lista para que te encuentren en Google.</p>
+              <div class="price-block">
+                <div><span class="price-old">Antes $500.000</span></div>
+                <div class="price-row">
+                  <span class="price-now">$350.000</span>
+                  <span class="price-period">pago único</span>
+                </div>
+                <div class="price-note">Ahorras $150.000 • Dominio se paga aparte</div>
+              </div>
+              <ul class="feature-list">
+                <li><strong>5 secciones:</strong> Inicio, Servicios, Nosotros, Galería y Contacto.</li>
+                <li>Número de contacto visible para tus clientes.</li>
+                <li>Diseño 100% adaptable a celular, tablet y computador.</li>
+                <li>SEO básico configurado para aparecer mejor en Google.</li>
+                <li>Certificado de seguridad SSL + <strong>Hosting obsequiado</strong> (1er año).</li>
+              </ul>
+              <div class="card-footer">
+                <a class="btn btn-wa btn-block" href="https://wa.me/573132939656?text=%C2%A1Hola%20PalkioTech!%20Quiero%20aprovechar%20la%20promo%20de%20Fin%20de%20A%C3%B1o%20en%20la%20Landing%20B%C3%A1sica%20Pago%20%C3%9Anico%20(%24350.000)." target="_blank" rel="noopener">
+                  Quiero la Landing Básica
+                </a>
+              </div>
+            </article>
+
+            <!-- Landing Premium Pago Único -->
+            <article class="card card-featured">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px;">
+                <span class="pill pill-promo">30% OFF</span>
+                <span class="pill pill-dark">⭐ Mejor valor</span>
+              </div>
+              <h3>Landing Premium</h3>
+              <p class="card-desc">Todo lo del plan básico más herramientas interactivas y tu dominio .com gratis el 1er año.</p>
+              <div class="price-block">
+                <div><span class="price-old">Antes $700.000</span></div>
+                <div class="price-row">
+                  <span class="price-now">$490.000</span>
+                  <span class="price-period">pago único</span>
+                </div>
+                <div class="price-note">Ahorras $210.000 • Incluye dominio .com gratis el 1er año</div>
+              </div>
+              <ul class="feature-list">
+                <li><strong>8 secciones a tu preferencia</strong> (ej. Testimonios, FAQ, Promos).</li>
+                <li><strong>Dominio .com GRATIS el primer año</strong> + Hosting obsequiado.</li>
+                <li>Diseño profesional integrado con WhatsApp y Redes Sociales.</li>
+                <li>Presentación visual / Carrusel + Galería multimedia.</li>
+                <li>Panel de administración, Formulario de contacto y Google Maps.</li>
+              </ul>
+              <div class="card-footer">
+                <a class="btn btn-wa btn-block" href="https://wa.me/573132939656?text=%C2%A1Hola%20PalkioTech!%20Quiero%20aprovechar%20la%20promo%20de%20Fin%20de%20A%C3%B1o%20en%20la%20Landing%20Premium%20Pago%20%C3%9Anico%20(%24490.000)." target="_blank" rel="noopener">
+                  Quiero la Landing Premium
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Subdomain Option -->
+        <div class="callout callout-blue" style="margin-top:32px;">
+          <div>
+            <h3 style="font-size:1.15rem; margin-bottom:6px;">¿No quieres comprar un dominio .com todavía?</h3>
+            <p>Usa un subdominio de nuestra red, por ejemplo: <code>eulalia.pkcol.com</code> o <code>eulalia-coffee.pkcol.com</code>.<br>
+            <strong>Solo subdominio: $35.000 / año</strong> &nbsp;•&nbsp; <strong>Subdominio + mantenimiento y modificaciones: $55.000 / año</strong>.</p>
+          </div>
+          <a class="btn btn-outline btn-sm" href="https://wa.me/573132939656?text=%C2%A1Hola%20PalkioTech!%20Quiero%20informaci%C3%B3n%20sobre%20el%20subdominio%20pkcol.com." target="_blank" rel="noopener">Preguntar por pkcol.com</a>
+        </div>
+
+        <!-- Bono Lanzamiento -->
+        <div class="callout callout-promo" style="margin-top:20px;">
+          <div>
+            <span class="pill pill-promo" style="margin-bottom:8px;">🎁 Bono Exclusivo al llevar tu Página Web</span>
+            <h3 style="font-size:1.25rem; margin-bottom:6px;">Llévate tu Punto en Google Maps por solo $15.000</h3>
+            <p>Precio normal: <s>$35.000</s> (ahorras $20.000). Incluye configuración de horarios, fotos iniciales, descripción y enlace directo de reseñas. <em>Aplica para 1 sede/ubicación por página contratada.</em></p>
+          </div>
+          <a class="btn btn-wa" href="https://wa.me/573132939656?text=%C2%A1Hola%20PalkioTech!%20Quiero%20mi%20P%C3%A1gina%20Web%20con%20el%20Bono%20de%20Punto%20Google%20a%20%2415.000." target="_blank" rel="noopener">Activar Bono por WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clear Operational Rules -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head center">
+          <span class="pill pill-blue">Cuentas claras, clientes felices</span>
+          <h2>¿Cómo trabajamos tu página web?</h2>
+        </div>
+
+        <div class="rules-grid">
+          <div class="rule-box">
+            <strong>💳 Forma de pago: 50% / 50%</strong>
+            <p>Abonas el 50% para iniciar el diseño y el 50% restante al hacer la entrega final. Aceptamos Nequi, Daviplata, Bancolombia y Llave Bre-B.</p>
+          </div>
+          <div class="rule-box">
+            <strong>⏱️ Tiempo de entrega: 5 a 8 días hábiles</strong>
+            <p>Contados a partir del momento en que nos entregas la información básica de tu negocio (logo, textos, precios y fotos).</p>
+          </div>
+          <div class="rule-box">
+            <strong>✏️ ¿Qué es 1 cambio gratis incluido?</strong>
+            <p>Es la modificación o actualización completa de <strong>1 sección</strong> de tu página (textos, fotos o precios). Se entrega en 24 a 48 horas hábiles y los cambios no son acumulables de un año al otro.</p>
+          </div>
+          <div class="rule-box">
+            <strong>📅 Renovaciones y extras</strong>
+            <p>En Pago Único la página es tuya y solo renuevas tu dominio anualmente. En Planes Anuales la renovación está sujeta al ajuste de dominio e IPC. Secciones adicionales se cotizan aparte.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="brand-logo on-dark"><img src="assets/logo-mark.png" alt="" width="48" height="48"><span class="wordmark"><b>Palkio</b><span>Tech</span></span></span>
+          <p>Tecnología fácil para que tu negocio venda más, sin enredos. Bogotá, Colombia.</p>
+        </div>
+        <div>
+          <h4>Otras Soluciones</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Portafolio General</a></li>
+            <li><a href="palkiotag.html">Google y PalkioTag</a></li>
+            <li><a href="qr-dinamicos.html">Códigos QR Dinámicos</a></li>
+            <li><a href="fidelidad.html">Tarjetas de Fidelidad</a></li>
+            <li><a href="index.html#combos">Combos de Fin de Año</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contacto Directo</h4>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/573132939656" target="_blank" rel="noopener">WhatsApp: +57 313 293 9656</a></li>
+            <li><a href="mailto:palkiotech@gmail.com">palkiotech@gmail.com</a></li>
+            <li><a href="https://www.palkiotech.com/" target="_blank" rel="noopener">www.palkiotech.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 PalkioTech. Todos los derechos reservados.</span>
+        <span>Precios en COP • Promos válidas hasta el 31 de diciembre o primeros 10 cupos.</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/573132939656?text=%C2%A1Hola%20PalkioTech!%20Quiero%20asesor%C3%ADa%20para%20mi%20P%C3%A1gina%20Web." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 .5C7.44.5.5 7.44.5 16c0 2.74.72 5.41 2.08 7.77L.38 31.62l8.04-2.11A15.44 15.44 0 0016 31.5c8.56 0 15.5-6.94 15.5-15.5S24.56.5 16 .5zm0 28.35a12.8 12.8 0 01-6.53-1.79l-.47-.28-4.77 1.25 1.27-4.65-.31-.48A12.82 12.82 0 013.15 16C3.15 8.91 8.91 3.15 16 3.15S28.85 8.91 28.85 16 23.09 28.85 16 28.85zm7.03-9.6c-.39-.19-2.28-1.12-2.63-1.25-.35-.13-.61-.19-.87.19-.26.39-1 1.25-1.22 1.51-.22.26-.45.29-.84.1-.39-.19-1.63-.6-3.1-1.92-1.15-1.02-1.92-2.29-2.15-2.67-.22-.39-.02-.6.17-.79.17-.17.39-.45.58-.68.19-.22.26-.39.39-.64.13-.26.06-.48-.03-.68-.1-.19-.87-2.09-1.19-2.86-.31-.75-.63-.65-.87-.66h-.74c-.26 0-.68.1-1.03.48-.35.39-1.35 1.32-1.35 3.22s1.38 3.74 1.58 3.99c.19.26 2.72 4.16 6.6 5.83.92.4 1.64.64 2.2.82.92.29 1.76.25 2.43.15.74-.11 2.28-.93 2.6-1.83.32-.9.32-1.67.22-1.83-.09-.16-.35-.26-.74-.45z"/></svg>
+    <span>Escríbenos</span>
+  </a>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
+
+
