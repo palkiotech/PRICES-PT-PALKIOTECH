@@ -1136,3 +1136,14 @@ code { font-family: ui-monospace, Consolas, monospace; background: var(--surface
 .footer-grid { border-bottom-color: rgba(230, 201, 143, 0.18); }
 .grid-4 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 285px), 1fr)); }
 .hero-cta .btn { white-space: normal; }
+
+/* Ajuste v4: "Price" antes de PalkioTech en el logo */
+.brand-logo .brand-price {
+  font-style: normal;
+  font-weight: 800;
+  color: var(--brand);
+  margin-right: 4px;
+}
+.brand-logo.on-dark .brand-price {
+  color: var(--gold-light);
+}
