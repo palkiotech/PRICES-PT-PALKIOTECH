@@ -27,7 +27,7 @@
 Tu página web es como tener el mejor local de tu negocio abierto las 24 horas en el celular de tus clientes. Te da confianza inmediata, permite que te encuentren en Google y lleva a las personas directo a tu WhatsApp listas para comprar.
 
 ### Guía rápida: ¿Pago Único o Plan Anual?
-* **Elige Pago Único** si prefieres pagar una sola vez por el diseño, ser dueño de tu página y al año siguiente renovar únicamente tu nombre en internet (dominio).
+* **Elige Pago Único** si prefieres pagar una sola vez por el diseño, ser dueño de tu página y, desde el segundo año, pagar por tu cuenta el hosting y el dominio.
 * **Elige Plan Anual** si quieres arrancar hoy con menor inversión y olvidarte del mantenimiento, porque incluye dominio, hosting y cambios de secciones durante todo el año.
 
 ---
@@ -36,7 +36,7 @@ Tu página web es como tener el mejor local de tu negocio abierto las 24 horas e
 
 | Plan | Precio Regular | Descuento Fin de Año | **Precio Final** | ¿Qué incluye? |
 | :--- | :---: | :---: | :---: | :--- |
-| **Landing Básica** | ~~$500.000~~ | **30% OFF** *(Ahorras $150.000)* | **$350.000** | • **5 secciones:** Inicio, Servicios, Nosotros, Galería y Contacto<br>• Número de contacto visible<br>• Adaptable a celular, tablet y computador<br>• Lista para aparecer en Google (SEO básico)<br>• Certificado de seguridad SSL (candadito seguro)<br>• **Hosting obsequiado** *(1er año / sujeto a renovación de dominio o soporte)*<br>• *Dominio propio se paga aparte* |
+| **Landing Básica** | ~~$500.000~~ | **30% OFF** *(Ahorras $150.000)* | **$350.000** | • **5 secciones:** Inicio, Servicios, Nosotros, Galería y Contacto<br>• Número de contacto visible<br>• Adaptable a celular, tablet y computador<br>• Lista para aparecer en Google (SEO básico)<br>• Certificado de seguridad SSL (candadito seguro)<br>• **Hosting gratis el 1er año** *(desde el 2º año el hosting corre por cuenta del cliente)*<br>• *Dominio propio se paga aparte* |
 | **Landing Premium** ⭐ | ~~$700.000~~ | **30% OFF** *(Ahorras $210.000)* | **$490.000** | • **Todo lo del Plan Básico +**<br>• **8 secciones a tu gusto** *(ej. Testimonios, Preguntas Frecuentes, Promos)*<br>• **Dominio `.com` GRATIS el primer año**<br>• Diseño profesional integrado con WhatsApp<br>• Presentación visual / Carrusel animado<br>• Panel de administración para editar contenido<br>• Formulario de contacto<br>• Galería multimedia, Redes sociales y Google Maps |
 
 > **¿Aún no quieres comprar dominio `.com` propio?**  
@@ -62,7 +62,7 @@ Al llevar cualquier Página Web (Pago Único o Anual), tu **Creación de Punto e
 * **¿Qué es 1 cambio gratis?** Corresponde a la **modificación o actualización completa de 1 sección** de tu página (textos, fotos, precios o datos). Se entrega en **24 a 48 horas hábiles** y los cambios no son acumulables de un año al otro.
 * **Tiempo de entrega:** **5 a 8 días hábiles** contados desde que nos entregas tu material (logo, fotos, textos y precios).
 * **Forma de pago:** **50% al iniciar** el proyecto y **50% al entregarlo** listo.
-* **Renovaciones:** Los precios de los planes anuales aplican para el 1er año; renovaciones sujetas al incremento del dominio y del IPC. En modalidad anual el servicio funciona por suscripción (si no se renueva, la página se pausa).
+* **Renovaciones:** En **Pago Único**, desde el 2º año el hosting y el dominio corren por cuenta del cliente. En **Plan Anual**, mientras el cliente renueve su suscripción se mantienen hosting, dominio y cambios incluidos; el precio de renovación puede cambiar cada año. Si no se renueva, la página se pausa.
 * **Extras:** Si necesitas secciones o páginas adicionales, se cotizan aparte según alcance.
 
 ---
@@ -101,8 +101,8 @@ Imprime tu QR **una sola vez** y cambia el destino (menú, promos, eventos, form
 | :--- | :---: | :---: | :--- |
 | **Individual Básico** | **$4.900 / mes** | **$49.000 / año** *(Antes $58.800)* | • 1 QR dinámico<br>• 500 escaneos al mes<br>• Historial de analítica: 7 días |
 | **Básico** | **$8.900 / mes** | **$89.000 / año** *(Antes $106.800)* | • 2 QR dinámicos<br>• **1.000 escaneos al mes en total**<br>• Historial de analítica: 7 días |
-| **Emprendedor** ⭐ | **$19.900 / mes** | **$199.000 / año** *(Antes $238.800)* | • 10 QR dinámicos<br>• **10.000 escaneos al mes**<br>• Historial de analítica: 90 días<br>• 5 carpetas<br>• Tu logo dentro del QR<br>• Descarga en alta calidad (PNG y SVG)<br>• Sin marca QRio |
-| **Pro** | **$49.900 / mes** | **$499.000 / año** *(Antes $598.800)* | • 50 QR dinámicos<br>• **100.000 escaneos al mes**<br>• Historial de analítica: 1 año<br>• Carpetas ilimitadas<br>• Tu logo + PNG y SVG + Sin marca QRio<br>• Programar cambios de destino<br>• Creación masiva por CSV<br>• 3 personas en el equipo |
+| **Emprendedor** ⭐ | **$19.900 / mes** | **$199.000 / año** *(Antes $238.800)* | • 10 QR dinámicos<br>• **10.000 escaneos al mes**<br>• Historial de analítica: 90 días<br>• 5 carpetas<br>• Tu logo dentro del QR<br>• Descarga en alta calidad (PNG y SVG)<br>• Sin marca de agua |
+| **Pro** | **$49.900 / mes** | **$499.000 / año** *(Antes $598.800)* | • 50 QR dinámicos<br>• **100.000 escaneos al mes**<br>• Historial de analítica: 1 año<br>• Carpetas ilimitadas<br>• Tu logo + PNG y SVG + Sin marca de agua<br>• Programar cambios de destino<br>• Creación masiva por CSV<br>• 3 personas en el equipo |
 
 ---
 
@@ -131,7 +131,7 @@ Reemplaza las tarjeticas de cartón que la gente bota por una tarjeta digital qu
   2. Punto Google + Mostrador Acrílico NFC/QR Básico *(Individual $90.000)*
   3. 1er mes de QR Dinámico Individual *(Individual $4.900)*
 * **Valor regular por separado:** ~~$494.900~~
-* **🔥 Precio Combo Fin de Año:** **$305.000** *(**38% OFF** — Ahorras $189.900 frente al valor regular y $34.900 extra frente a las promos individuales).*
+* **🔥 Precio Combo Fin de Año:** **$305.000** *(**38% OFF** — Ahorras $189.900 frente al valor regular y $29.900 extra frente a las promos individuales).*
 
 ### 👑 Combo 2: Local Imparable *(Todo en Uno)*
 * **Incluye:**
@@ -157,7 +157,7 @@ Reemplaza las tarjeticas de cartón que la gente bota por una tarjeta digital qu
 4. **¿Cómo se realiza el pago?**
    Puedes pagar por **Nequi, Daviplata, Bancolombia o Llave Bre-B**. Para páginas web pagas el **50% al iniciar** y el **50% restante al entregarte el proyecto**.
 5. **¿Qué pasa cuando se cumple el año?**
-   En **Pago Único**, la página es tuya y solo renuevas tu dominio anual. En **Plan Anual**, renuevas tu suscripción (sujeta a ajuste de dominio e IPC) para mantener todo activo junto con tus cambios gratis del año.
+   En **Pago Único**, la página es tuya y desde el segundo año el hosting y el dominio corren por tu cuenta. En **Plan Anual**, mientras renueves tu suscripción todo sigue incluido (hosting, dominio y cambios gratis del año); el precio de renovación puede cambiar cada año.
 
 ---
 

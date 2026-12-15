@@ -8,10 +8,42 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/png" href="assets/logo-mark.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="canonical" href="https://pricespt.palkiotech.com/">
+  <meta name="theme-color" content="#FDFBF7">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PalkioTech">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:url" content="https://pricespt.palkiotech.com/">
+  <meta property="og:title" content="PalkioTech — Portafolio de Servicios y Precios Claros">
+  <meta property="og:description" content="Páginas web, Google Maps + NFC (PalkioTag), códigos QR dinámicos y tarjetas de fidelidad digitales para hacer crecer tu negocio sin enredos.">
+  <meta property="og:image" content="https://pricespt.palkiotech.com/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="PalkioTech: páginas web, Google Maps, QR dinámicos y fidelidad para tu negocio">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="assets/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "PalkioTech",
+    "url": "https://pricespt.palkiotech.com/",
+    "logo": "https://pricespt.palkiotech.com/assets/logo-128.png",
+    "image": "https://pricespt.palkiotech.com/assets/og-image.jpg",
+    "description": "Páginas web, Google Maps + NFC (PalkioTag), códigos QR dinámicos y tarjetas de fidelidad digitales para negocios.",
+    "telephone": "+57 313 293 9656",
+    "email": "palkiotech@gmail.com",
+    "priceRange": "$$",
+    "areaServed": "CO",
+    "address": { "@type": "PostalAddress", "addressLocality": "Bogotá", "addressCountry": "CO" },
+    "sameAs": ["https://www.palkiotech.com/"]
+  }
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
   <!-- Top Seasonal Promo Bar -->
   <div class="promo-bar">
@@ -23,7 +55,7 @@
   <header class="site-header">
     <div class="container nav-inner">
       <a href="index.html" class="brand-link" aria-label="Inicio PalkioTech">
-        <span class="brand-logo"><img src="assets/logo-mark.png" alt="" width="44" height="44"><span class="wordmark"><em class="brand-price">Price</em> <b>Palkio</b><span>Tech</span></span></span>
+        <span class="brand-logo"><img src="assets/logo-128.png" alt="" width="44" height="44"><span class="wordmark"><em class="brand-price">Price</em> <b>Palkio</b><span>Tech</span></span></span>
       </a>
 
       <nav class="nav-links" aria-label="Navegación principal">
@@ -56,7 +88,7 @@
     </div>
   </header>
 
-  <main>
+  <main id="contenido">
     <!-- Hero -->
     <section class="hero">
       <div class="container hero-grid">
@@ -79,34 +111,35 @@
           </div>
         </div>
 
-        <aside class="hero-card" aria-label="Resumen rápido de precios">
-          <div class="hero-card-title">Mapa rápido de soluciones (clic para ver detalles)</div>
+        <aside class="hero-card" aria-label="Elige según lo que necesitas">
+          <div class="hero-card-title">¿Qué necesita tu negocio?</div>
+          <p class="hero-card-sub">Toca la opción que más se parezca a lo que buscas.</p>
           <div class="quick-list">
             <a href="paginas-web.html" class="quick-item">
               <div>
-                <strong>🌐 Páginas Web</strong>
-                <small>Tu vitrina abierta 24/7 • Hasta 40% OFF</small>
+                <strong>🌐 Que me encuentren en internet</strong>
+                <small>Página web con botón a tu WhatsApp</small>
               </div>
               <span class="quick-price">Desde $210.000</span>
             </a>
             <a href="palkiotag.html" class="quick-item">
               <div>
-                <strong>📍 Google y PalkioTag</strong>
-                <small>Google Maps + Tarjetas y Acrílicos NFC</small>
+                <strong>📍 Salir en Google Maps y tener más reseñas</strong>
+                <small>Punto en Google + tarjeta o acrílico NFC</small>
               </div>
               <span class="quick-price">Desde $35.000</span>
             </a>
             <a href="qr-dinamicos.html" class="quick-item">
               <div>
-                <strong>📱 Códigos QR Dinámicos</strong>
-                <small>Cambia menús y promos sin reimprimir</small>
+                <strong>📱 Cambiar mi menú o promos sin reimprimir</strong>
+                <small>Códigos QR que editas cuando quieras</small>
               </div>
               <span class="quick-price">Desde $4.900/mes</span>
             </a>
             <a href="fidelidad.html" class="quick-item">
               <div>
-                <strong>💳 Tarjetas de Fidelidad</strong>
-                <small>Sellos digitales en el celular, sin apps</small>
+                <strong>💳 Que mis clientes vuelvan</strong>
+                <small>Tarjeta de sellos en el celular, sin apps</small>
               </div>
               <span class="quick-price">$40.000/mes</span>
             </a>
@@ -119,7 +152,7 @@
     <section id="servicios" class="section section-alt">
       <div class="container">
         <div class="section-head center">
-          <span class="pill pill-blue">Paso a paso, sin abrumarte</span>
+          <span class="pill pill-blue">Nuestros 4 servicios</span>
           <h2>Elige lo que tu negocio necesita hoy</h2>
           <p>Cada servicio tiene su propia página con precios exactos, qué incluye y cómo te ayuda a vender más. Entra al que te interese o escríbenos y te guiamos.</p>
         </div>
@@ -127,8 +160,8 @@
         <div class="grid-2">
           <!-- Card 1: Páginas Web -->
           <article class="card card-featured">
-            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:16px;">
-              <div class="card-icon" style="margin:0;">🌐</div>
+            <div class="card-top">
+              <div class="card-icon">🌐</div>
               <span class="pill pill-promo">Hasta 40% OFF Fin de Año</span>
             </div>
             <h3>Páginas Web (Landing Pages)</h3>
@@ -141,7 +174,7 @@
               <div class="price-note">🎁 Bono: Punto en Google por solo $15.000 al llevar tu web</div>
             </div>
             <ul class="feature-list">
-              <li>Planes de <strong>Pago Único</strong> (la página es tuya) o <strong>Anual Todo Incluido</strong>.</li>
+              <li><strong>Pago Único</strong> (la página es tuya; desde el 2º año pagas hosting y dominio) o <strong>Anual Todo Incluido</strong>.</li>
               <li>Se ve perfecta en celular, tablet y computador + candadito SSL.</li>
               <li>Entrega rápida en 5 a 8 días hábiles • Pagas 50% al iniciar y 50% al entregar.</li>
             </ul>
@@ -152,8 +185,8 @@
 
           <!-- Card 2: Google & PalkioTag -->
           <article class="card">
-            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:16px;">
-              <div class="card-icon" style="margin:0;">📍</div>
+            <div class="card-top">
+              <div class="card-icon">📍</div>
               <span class="pill pill-blue">Reseñas en 3 segundos</span>
             </div>
             <h3>Google y Posicionamiento (PalkioTag)</h3>
@@ -177,8 +210,8 @@
 
           <!-- Card 3: QR Dinámicos -->
           <article class="card">
-            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:16px;">
-              <div class="card-icon" style="margin:0;">📱</div>
+            <div class="card-top">
+              <div class="card-icon">📱</div>
               <span class="pill pill-green">2 meses gratis al año</span>
             </div>
             <h3>Códigos QR Dinámicos</h3>
@@ -202,8 +235,8 @@
 
           <!-- Card 4: Tarjetas de Fidelidad -->
           <article class="card">
-            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:16px;">
-              <div class="card-icon" style="margin:0;">💳</div>
+            <div class="card-top">
+              <div class="card-icon">💳</div>
               <span class="pill pill-green">Configuración $50.000 GRATIS</span>
             </div>
             <h3>Tarjetas de Fidelidad Digitales</h3>
@@ -240,7 +273,7 @@
         <div class="grid-2">
           <!-- Combo 1 -->
           <article class="card card-combo">
-            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:12px;">
+            <div class="card-top">
               <span class="pill pill-promo">🔥 38% OFF</span>
               <span class="pill pill-blue">Ideal para arrancar</span>
             </div>
@@ -255,7 +288,7 @@
                 <span class="price-now">$305.000</span>
                 <span class="price-period">COP (arranque 1er año)</span>
               </div>
-              <div class="price-note">Ahorras $34.900 extra frente a llevarlos con promos individuales</div>
+              <div class="price-note">Ahorras $29.900 extra frente a llevarlos con promos individuales</div>
             </div>
             <ul class="feature-list">
               <li><strong>Web Básica Anual</strong> con dominio propio .com + hosting + 2 cambios/año.</li>
@@ -271,7 +304,7 @@
 
           <!-- Combo 2 -->
           <article class="card card-combo">
-            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:12px;">
+            <div class="card-top">
               <span class="pill pill-promo">👑 45% OFF • Más completo</span>
               <span class="pill pill-dark">Todo en Uno</span>
             </div>
@@ -302,17 +335,43 @@
           </article>
         </div>
 
-        <div class="callout callout-blue" style="margin-top:24px;">
+        <div class="callout callout-blue stack-md">
           <div>
             <strong>Transparencia total desde el día 1 (Cero sorpresas en el Mes 2):</strong>
-            <p style="margin-top:4px;">Los combos incluyen tu primer mes activo de QR y/o Tarjeta de Fidelidad para que los pruebes en vivo con tus clientes. A partir del mes 2, tú decides si continúas con la mensualidad o los pausas sin cláusulas de permanencia.</p>
+            <p>Los combos incluyen tu primer mes activo de QR y/o Tarjeta de Fidelidad para que los pruebes en vivo con tus clientes. A partir del mes 2, tú decides si continúas con la mensualidad o los pausas sin cláusulas de permanencia.</p>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- Cómo funciona -->
+    <section id="como-funciona" class="section section-alt">
+      <div class="container">
+        <div class="section-head center">
+          <span class="pill pill-blue">Cómo funciona</span>
+          <h2>Empezar es así de fácil</h2>
+          <p>No necesitas saber de tecnología. Nosotros hacemos la parte difícil.</p>
+        </div>
+
+        <ol class="steps">
+          <li>
+            <h3>Nos escribes por WhatsApp</h3>
+            <p>Cuéntanos qué vende tu negocio y qué quieres lograr. La asesoría no tiene costo.</p>
+          </li>
+          <li>
+            <h3>Te recomendamos lo justo</h3>
+            <p>Te decimos qué plan te sirve y cuánto cuesta, sin venderte cosas que no necesitas.</p>
+          </li>
+          <li>
+            <h3>Lo dejamos funcionando</h3>
+            <p>Lo configuramos todo, te lo entregamos listo y te enseñamos a usarlo.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
     <!-- Why PalkioTech + Payment Strip -->
-    <section class="section section-alt">
+    <section class="section">
       <div class="container">
         <div class="section-head center">
           <span class="pill pill-blue">¿Por qué elegirnos?</span>
@@ -320,7 +379,7 @@
           <p>No te entregamos un enlace y desaparecemos. Creamos soluciones claras que realmente usan tus clientes.</p>
         </div>
 
-        <div class="grid-4" style="margin-bottom:36px;">
+        <div class="grid-4">
           <div class="card">
             <div class="card-icon">🗣️</div>
             <h3>Cero enredos</h3>
@@ -344,7 +403,7 @@
         </div>
 
         <div class="trust-strip">
-          <strong style="font-family:var(--font-display); margin-right:6px;">Medios de pago aceptados:</strong>
+          <strong class="trust-strip-title">Medios de pago aceptados:</strong>
           <span class="pay-chip">💜 Nequi</span>
           <span class="pay-chip">❤️ Daviplata</span>
           <span class="pay-chip">💛 Bancolombia</span>
@@ -355,7 +414,7 @@
     </section>
 
     <!-- FAQ -->
-    <section id="preguntas" class="section">
+    <section id="preguntas" class="section section-alt">
       <div class="container">
         <div class="section-head center">
           <span class="pill pill-blue">Dudas frecuentes</span>
@@ -381,7 +440,7 @@
           </div>
           <div class="faq-item">
             <button class="faq-q" type="button">¿Qué pasa cuando se cumple el año?</button>
-            <div class="faq-a">En los planes de <strong>Pago Único</strong>, la página es tuya y al año solo renuevas tu dominio. En los <strong>Planes Anuales</strong>, renuevas tu suscripción (sujeta a ajuste del dominio y del IPC) para mantener todo activo junto con tus cambios gratis incluidos del año.</div>
+            <div class="faq-a">En <strong>Pago Único</strong> la página es tuya: el primer año te regalamos el hosting y, desde el segundo año, <strong>el hosting y el dominio corren por tu cuenta</strong>. En los <strong>Planes Anuales</strong>, mientras renueves tu suscripción todo sigue incluido (hosting, dominio y tus cambios gratis del año); el precio de renovación puede cambiar cada año.</div>
           </div>
         </div>
       </div>
@@ -393,7 +452,7 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <span class="brand-logo on-dark"><img src="assets/logo-mark.png" alt="" width="48" height="48"><span class="wordmark"><em class="brand-price">Price</em> <b>Palkio</b><span>Tech</span></span></span>
+          <span class="brand-logo on-dark"><img src="assets/logo-128.png" alt="" width="48" height="48"><span class="wordmark"><em class="brand-price">Price</em> <b>Palkio</b><span>Tech</span></span></span>
           <p>Hacemos que la tecnología trabaje para tu negocio con soluciones claras, rápidas y al alcance de tu bolsillo. Bogotá, Colombia.</p>
         </div>
 
@@ -421,7 +480,7 @@
       </div>
 
       <div class="footer-bottom">
-        <span>© 2026 PalkioTech. Todos los derechos reservados.</span>
+        <span>© 2026 PalkioTech. Todos los derechos reservados. • <a href="privacidad.html">Política de privacidad</a></span>
         <span>Precios en Pesos Colombianos (COP) • Promos de Fin de Año sujetas a cupos.</span>
       </div>
     </div>
